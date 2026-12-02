@@ -1,0 +1,52 @@
+{
+  "documents": [
+    {
+      "id": "doi-tra-v1",
+      "current": false,
+      "roles": ["ban-hang", "van-hanh"],
+      "text": "Đổi trả sản phẩm nguyên tem trong 30 ngày từ ngày nhận. Phiếu đổi trả sản phẩm gửi tại quầy."
+    },
+    {
+      "id": "doi-tra-v2",
+      "current": true,
+      "roles": ["ban-hang", "van-hanh"],
+      "text": "Đổi trả sản phẩm nguyên tem trong 14 ngày từ ngày nhận. Mẫu yêu cầu đổi trả gửi qua cổng nội bộ."
+    },
+    {
+      "id": "giao-hang-v1",
+      "current": true,
+      "roles": ["ban-hang", "van-hanh"],
+      "text": "Thời gian giao hàng nội thành là hai ngày làm việc. Kiểm tra mã vận đơn trên cổng giao hàng."
+    },
+    {
+      "id": "han-muc-v1",
+      "current": true,
+      "roles": ["van-hanh"],
+      "text": "Hạn mức duyệt hoàn tiền của nhóm vận hành là hai triệu đồng mỗi yêu cầu."
+    },
+    {
+      "id": "xuat-kho-v1",
+      "current": true,
+      "roles": ["van-hanh"],
+      "text": "Mẫu biên bản bàn giao kho dành cho nhân viên xuất hàng."
+    },
+    {
+      "id": "nhap-kho-v1",
+      "current": true,
+      "roles": ["van-hanh"],
+      "text": "Mẫu biên bản bàn giao kho dành cho nhân viên nhận hàng."
+    }
+  ],
+  "cases": [
+    {"id": "Q01", "role": "ban-hang", "question": "Đổi trả sản phẩm nguyên tem trong bao nhiêu ngày?", "expected": "doi-tra-v2"},
+    {"id": "Q02", "role": "ban-hang", "question": "Mẫu yêu cầu đổi trả gửi qua đâu?", "expected": "doi-tra-v2"},
+    {"id": "Q03", "role": "ban-hang", "question": "Thời gian giao hàng nội thành mấy ngày làm việc?", "expected": "giao-hang-v1"},
+    {"id": "Q04", "role": "van-hanh", "question": "Kiểm tra mã vận đơn ở đâu?", "expected": "giao-hang-v1"},
+    {"id": "Q05", "role": "van-hanh", "question": "Hạn mức duyệt hoàn tiền của nhóm vận hành?", "expected": "han-muc-v1"},
+    {"id": "Q06", "role": "ban-hang", "question": "Hạn mức duyệt hoàn tiền của nhóm vận hành?", "expected": null},
+    {"id": "Q07", "role": "ban-hang", "question": "Có sửa cân điện tử?", "expected": null},
+    {"id": "Q08", "role": "van-hanh", "question": "Quà sinh nhật nhân sự?", "expected": null},
+    {"id": "Q09", "role": "van-hanh", "question": "Mẫu biên bản bàn giao kho nằm ở đâu?", "expected": null},
+    {"id": "Q10", "role": "van-hanh", "question": "Mẫu biên bản bàn giao kho cho nhân viên xuất hàng?", "expected": "xuat-kho-v1"}
+  ]
+}
